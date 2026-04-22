@@ -1,0 +1,37 @@
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local-only settings
+.claude/settings.local.json
+
+# Word / Office lock files
+~$*.docx
+~$*.doc
+~$*.xlsx
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env / secrets
+*.env
+.env.*
+!.env.example
+
+# Local load-test artifacts
+loadtest/results/
+
+# Thesis documents and reference material (kept out of code repo)
+*.docx
+*.doc
+*.pdf
+*.url
