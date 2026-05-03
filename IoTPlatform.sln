@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{61B58A24-8A46-4EE8-8D45-BE1A24012053}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Shared", "src\IoTPlatform.Shared\IoTPlatform.Shared.csproj", "{2D73FAFC-D45D-4337-A210-55F8C2241631}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Ingress", "src\IoTPlatform.Ingress\IoTPlatform.Ingress.csproj", "{A48CEA87-E115-4612-B231-9C93F13DA48B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Persistence", "src\IoTPlatform.Persistence\IoTPlatform.Persistence.csproj", "{7D47562B-4CE9-4266-81E7-7105C2F3610E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Analyzer", "src\IoTPlatform.Analyzer\IoTPlatform.Analyzer.csproj", "{253F8727-5A33-4646-9A0E-2F443812F255}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Api", "src\IoTPlatform.Api\IoTPlatform.Api.csproj", "{DA87B3D2-B441-4F69-8207-4CA55F34C11D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F4D2D6D3-A7CF-4193-A974-53E8D7D41006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IoTPlatform.Shared.Tests", "tests\IoTPlatform.Shared.Tests\IoTPlatform.Shared.Tests.csproj", "{F9BF4D42-AEBF-4C6F-9B47-0E864A145586}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D73FAFC-D45D-4337-A210-55F8C2241631}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D73FAFC-D45D-4337-A210-55F8C2241631}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D73FAFC-D45D-4337-A210-55F8C2241631}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D73FAFC-D45D-4337-A210-55F8C2241631}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A48CEA87-E115-4612-B231-9C93F13DA48B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A48CEA87-E115-4612-B231-9C93F13DA48B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A48CEA87-E115-4612-B231-9C93F13DA48B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A48CEA87-E115-4612-B231-9C93F13DA48B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D47562B-4CE9-4266-81E7-7105C2F3610E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D47562B-4CE9-4266-81E7-7105C2F3610E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D47562B-4CE9-4266-81E7-7105C2F3610E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D47562B-4CE9-4266-81E7-7105C2F3610E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{253F8727-5A33-4646-9A0E-2F443812F255}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{253F8727-5A33-4646-9A0E-2F443812F255}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{253F8727-5A33-4646-9A0E-2F443812F255}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{253F8727-5A33-4646-9A0E-2F443812F255}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA87B3D2-B441-4F69-8207-4CA55F34C11D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA87B3D2-B441-4F69-8207-4CA55F34C11D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA87B3D2-B441-4F69-8207-4CA55F34C11D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA87B3D2-B441-4F69-8207-4CA55F34C11D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9BF4D42-AEBF-4C6F-9B47-0E864A145586}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9BF4D42-AEBF-4C6F-9B47-0E864A145586}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9BF4D42-AEBF-4C6F-9B47-0E864A145586}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9BF4D42-AEBF-4C6F-9B47-0E864A145586}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2D73FAFC-D45D-4337-A210-55F8C2241631} = {61B58A24-8A46-4EE8-8D45-BE1A24012053}
+		{A48CEA87-E115-4612-B231-9C93F13DA48B} = {61B58A24-8A46-4EE8-8D45-BE1A24012053}
+		{7D47562B-4CE9-4266-81E7-7105C2F3610E} = {61B58A24-8A46-4EE8-8D45-BE1A24012053}
+		{253F8727-5A33-4646-9A0E-2F443812F255} = {61B58A24-8A46-4EE8-8D45-BE1A24012053}
+		{DA87B3D2-B441-4F69-8207-4CA55F34C11D} = {61B58A24-8A46-4EE8-8D45-BE1A24012053}
+		{F9BF4D42-AEBF-4C6F-9B47-0E864A145586} = {F4D2D6D3-A7CF-4193-A974-53E8D7D41006}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,7 @@
+<Project>
+  <!-- Skip native Windows AppHost entirely: services run via 'dotnet app.dll' inside Docker.
+       Avoids Google Drive file-lock errors on bin output during local builds. -->
+  <PropertyGroup>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+</Project>
